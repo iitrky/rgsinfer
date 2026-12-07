@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "RG-SInfer: Stratified Risk Certified Routing for Reliable Edge Cloud Inference under Corruption Shift"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "R"
+    given-names: "Ramya Devi"
+    orcid: "https://orcid.org/0000-0002-0734-5402"
+    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: "Julian"
+    given-names: "Anitha"
+    orcid: "https://orcid.org/0000-0002-8684-6220"
+    affiliation: "Saveetha Engineering College, Chennai, India"
+  - family-names: "Arul Dalton"
+    given-names: "G."
+    orcid: "https://orcid.org/0000-0002-5981-7176"
+    affiliation: "Saveetha Engineering College, Chennai, India"
+    email: "aruldalton@saveetha.ac.in"
+preferred-citation:
+  type: article
+  title: "Stratified Risk Certified Routing for Reliable Edge Cloud Inference under Corruption Shift"
+  authors:
+    - family-names: "R"
+      given-names: "Ramya Devi"
+    - family-names: "Julian"
+      given-names: "Anitha"
+    - family-names: "Arul Dalton"
+      given-names: "G."
+  status: submitted
+  year: 2026

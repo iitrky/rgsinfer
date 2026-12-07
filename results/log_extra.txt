@@ -1,0 +1,7 @@
+digits 0 done
+digits 1 done
+digits 2 done
+har 0 done
+har 1 done
+har 2 done
+done

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache/
+data/fashion/*.gz
+.venv/
+.ipynb_checkpoints/
+*.egg-info/
